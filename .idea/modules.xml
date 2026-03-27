@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="ProjectModuleManager">
+    <modules>
+      <module fileurl="file://$PROJECT_DIR$/.idea/sid_block_4_stock.iml" filepath="$PROJECT_DIR$/.idea/sid_block_4_stock.iml" />
+      <module fileurl="file://$PROJECT_DIR$/../sid_stock_actions_ov/.idea/sid_stock_actions_ov.iml" filepath="$PROJECT_DIR$/../sid_stock_actions_ov/.idea/sid_stock_actions_ov.iml" />
+      <module fileurl="file://$PROJECT_DIR$/../sid_stock_base/.idea/sid_stock_base.iml" filepath="$PROJECT_DIR$/../sid_stock_base/.idea/sid_stock_base.iml" />
+      <module fileurl="file://$PROJECT_DIR$/../sid_stock_move_line_base/.idea/sid_stock_move_line_base.iml" filepath="$PROJECT_DIR$/../sid_stock_move_line_base/.idea/sid_stock_move_line_base.iml" />
+      <module fileurl="file://$PROJECT_DIR$/../sid_stock_views_ov/.idea/sid_stock_views_ov.iml" filepath="$PROJECT_DIR$/../sid_stock_views_ov/.idea/sid_stock_views_ov.iml" />
+    </modules>
+  </component>
+</project>
